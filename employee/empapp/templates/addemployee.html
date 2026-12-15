@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add employee</title>
+</head>
+<body>
+    <h2>{{msg}}</h2>
+    <form>
+        Employee Id: <input
+        type="number"
+        placeholder="enter id"
+        name="eid"> <br><br>
+        Employee Name:<input
+        type="text"
+        placeholder="enter name"
+        name="name"><br><br>
+        Employee Dept: <input
+        type="text"
+        name="dept"
+        placeholder="enter department"><br><br>
+        Employee Salary:<input
+        type="number"
+        placeholder="enter salary"
+        name="salary"><br><br>
+        Employee Email:<input
+        type="text"
+        placeholder="enter email"
+        name="email"><br><br>
+
+        <button type="submit" formaction="{% url 'addemp' %}">add employee</button>
+    </form>
+</body>
+</html>
